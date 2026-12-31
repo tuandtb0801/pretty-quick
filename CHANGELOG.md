@@ -1,5 +1,11 @@
 # pretty-quick
 
+## 5.0.0-next.3
+
+### Minor Changes
+
+- [#230](https://github.com/prettier/pretty-quick/pull/230) [`4d943b8`](https://github.com/prettier/pretty-quick/commit/4d943b851f468abae24cdac02116cd88b2be7c13) Thanks [@DerekGang](https://github.com/DerekGang)! - feat: support multiple `--ignore-path` flags
+
 ## 5.0.0-next.2
 
 ### Major Changes
